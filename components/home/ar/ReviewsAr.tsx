@@ -2,7 +2,7 @@ import { homeAr } from '@/data/home-ar';
 import { SectionTitle } from '../ServicesGrid';
 
 export function ReviewsAr() {
-  const { reviews, googleBusinessUrl } = homeAr;
+  const { reviews, googleBusinessUrl, googleRating } = homeAr;
   return (
     <section className="section-pad bg-white">
       <div className="container-padded">
@@ -17,7 +17,10 @@ export function ReviewsAr() {
             ))}
           </div>
         ) : (
-          <p className="text-zinc-700">[تقييمات حقيقية من Google]</p>
+          <p className="leading-7 text-zinc-700">
+            <span className="block text-3xl font-black text-zinc-900">{googleRating.score} من 5</span>
+            من {googleRating.count} تقييم لفرع مصر الجديدة على Google ({googleRating.asOf})
+          </p>
         )}
         {googleBusinessUrl ? (
           <a href={googleBusinessUrl} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-11 items-center font-bold text-brand-red underline underline-offset-4">

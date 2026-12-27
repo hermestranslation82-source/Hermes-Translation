@@ -46,7 +46,7 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: any })
                 <MapPin size={16} className="mt-1 text-brand-gold shrink-0" />
                 <div>
                   <span className="block font-bold text-white text-xs">{locale === 'ar' ? 'فرع الجيزة (الرئيسي):' : 'Giza Branch (Main):'}</span>
-                  <span className="text-xs leading-5 text-white/80">{locale === 'ar' ? 'ميدان الجيزة، عمارة عمر أفندي، الدور الثامن، شقة 33' : 'Omar Effendi Bldg, Giza Square, 8th Floor, Apt 33'}</span>
+                  <span className="text-xs leading-5 text-white/80">{locale === 'ar' ? 'ميدان الجيزة، عمارة عمر أفندي، الدور الثامن، شقة 30' : 'Omar Effendi Bldg, Giza Square, 8th Floor, Apt 30'}</span>
                 </div>
               </div>
 
