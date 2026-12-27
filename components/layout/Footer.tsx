@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Facebook, Linkedin, Mail, MapPin, Phone, Youtube } from 'lucide-react';
+import { Mail, MapPin, Phone } from 'lucide-react';
 import { company, navItems, type Locale } from '@/data/site';
 import { Logo } from './Header';
 import { NewsletterForm } from './NewsletterForm';
@@ -14,13 +14,6 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: any })
         <div className="space-y-5">
           <Logo locale={locale} inverted />
           <p className="max-w-sm text-sm leading-7 text-white/80">{companyInfo.tagline[locale]}</p>
-          <div className="flex gap-3">
-            {[Facebook, Linkedin, Youtube].map((Icon, index) => (
-              <a key={index} href="#" className="rounded-md bg-white/10 p-2 hover:bg-white hover:text-brand-red transition-colors" aria-label="Social link">
-                <Icon size={18} />
-              </a>
-            ))}
-          </div>
         </div>
 
         <div>
