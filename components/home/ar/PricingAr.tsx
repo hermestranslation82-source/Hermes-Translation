@@ -2,6 +2,7 @@ import { homeAr } from '@/data/home-ar';
 import { SectionTitle } from '../ServicesGrid';
 
 export function PricingAr() {
+  if (homeAr.prices.length === 0) return null;
   return (
     <section className="section-pad bg-[#FAF8F8]">
       <div className="container-padded">

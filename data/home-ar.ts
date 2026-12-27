@@ -14,11 +14,8 @@ export const homeAr = {
     documentImage: null as string | null
   },
 
-  prices: [
-    { name: 'شهادة ميلاد', from: '[السعر]', delivery: '[مدة التسليم]' },
-    { name: 'كشف حساب', from: '[السعر]', delivery: '[مدة التسليم]' },
-    { name: 'مستند قانوني', from: '[السعر]', delivery: '[مدة التسليم]' }
-  ],
+  // القسم مخفي طول ما القايمة فاضية. مثال: { name: 'شهادة ميلاد', from: '...', delivery: '...' }
+  prices: [] as { name: string; from: string; delivery: string }[],
 
   branches: [
     {
