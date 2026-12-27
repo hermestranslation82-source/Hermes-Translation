@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: L
     path: '/contact', 
     title: locale === 'ar' ? 'تواصل معنا | هيرميس للترجمة المعتمدة' : 'Contact Us | Hermes Certified Translations', 
     description: locale === 'ar' 
-      ? 'تواصل مع هيرميس للترجمة المعتمدة - فرع الجيزة: ميدان الجيزة، عمارة عمر أفندي، الدور الثامن، شقة 33. فرع مصر الجديدة: عمارات العبور، عمارة 31، الدور 14، شقة 163. هاتف وواتساب: \u200E+20 150 159 1531'
-      : 'Contact Hermes Certified Translations - Giza branch: Omar Effendi Bldg, 8th Floor, Apt 33 | Heliopolis: El-Obour Bldgs 31, 14th Floor, Apt 163. Phone & WhatsApp: +20 150 159 1531' 
+      ? 'تواصل مع هيرميس للترجمة المعتمدة - فرع الجيزة: ميدان الجيزة، عمارة عمر أفندي، الدور الثامن، شقة 30. فرع مصر الجديدة: عمارات العبور، عمارة 31، الدور 14، شقة 163. هاتف وواتساب: \u200E+20 150 159 1531'
+      : 'Contact Hermes Certified Translations - Giza branch: Omar Effendi Bldg, 8th Floor, Apt 30 | Heliopolis: El-Obour Bldgs 31, 14th Floor, Apt 163. Phone & WhatsApp: +20 150 159 1531' 
   });
 }
 
@@ -98,8 +98,8 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
                   <MapPin size={18} className="mt-1 text-brand-red shrink-0" />
                   <p className="font-semibold leading-relaxed">
                     {isRtl 
-                      ? 'ميدان الجيزة، عمارة عمر أفندي، الدور الثامن، شقة 33' 
-                      : 'Omar Effendi Building, Giza Square, 8th Floor, Apt 33'}
+                      ? 'ميدان الجيزة، عمارة عمر أفندي، الدور الثامن، شقة 30' 
+                      : 'Omar Effendi Building, Giza Square, 8th Floor, Apt 30'}
                   </p>
                 </div>
                 <div className="flex items-center gap-3 text-zinc-500">

@@ -12,7 +12,7 @@ export function BlogPreview({ locale }: { locale: Locale }) {
           {blogPosts.map((post, index) => (
             <article key={post.slug} className="card overflow-hidden">
               <div className="relative aspect-video">
-                <Image src={`https://picsum.photos/seed/hermes-${index}/700/420`} alt={post.title[locale]} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover" />
+                <Image src={`/home/blog-${index + 1}.webp`} alt={post.title[locale]} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover" />
               </div>
               <div className="p-6">
                 <time className="text-sm font-bold text-brand-red">{post.date}</time>

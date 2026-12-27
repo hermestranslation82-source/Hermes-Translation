@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Facebook, Linkedin, Mail, MapPin, Phone, Youtube } from 'lucide-react';
+import { Mail, MapPin, Phone } from 'lucide-react';
 import { company, navItems, type Locale } from '@/data/site';
 import { Logo } from './Header';
 import { NewsletterForm } from './NewsletterForm';
@@ -14,13 +14,6 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: any })
         <div className="space-y-5">
           <Logo locale={locale} inverted />
           <p className="max-w-sm text-sm leading-7 text-white/80">{companyInfo.tagline[locale]}</p>
-          <div className="flex gap-3">
-            {[Facebook, Linkedin, Youtube].map((Icon, index) => (
-              <a key={index} href="#" className="rounded-md bg-white/10 p-2 hover:bg-white hover:text-brand-red transition-colors" aria-label="Social link">
-                <Icon size={18} />
-              </a>
-            ))}
-          </div>
         </div>
 
         <div>
@@ -53,7 +46,7 @@ export function Footer({ locale, settings }: { locale: Locale; settings?: any })
                 <MapPin size={16} className="mt-1 text-brand-gold shrink-0" />
                 <div>
                   <span className="block font-bold text-white text-xs">{locale === 'ar' ? 'فرع الجيزة (الرئيسي):' : 'Giza Branch (Main):'}</span>
-                  <span className="text-xs leading-5 text-white/80">{locale === 'ar' ? 'ميدان الجيزة، عمارة عمر أفندي، الدور الثامن، شقة 33' : 'Omar Effendi Bldg, Giza Square, 8th Floor, Apt 33'}</span>
+                  <span className="text-xs leading-5 text-white/80">{locale === 'ar' ? 'ميدان الجيزة، عمارة عمر أفندي، الدور الثامن، شقة 30' : 'Omar Effendi Bldg, Giza Square, 8th Floor, Apt 30'}</span>
                 </div>
               </div>
 

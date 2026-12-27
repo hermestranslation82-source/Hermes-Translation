@@ -63,15 +63,15 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
     'مترجمون معتمدون من وزارة العدل المصرية وتطابق مصطلحي كامل.',
     'ختم اعتماد رسمي مقبول وموثوق لدى كافة السفارات والجهات الحكومية.',
     'تسليم سريع خلال 24-48 ساعة مع توفر خدمة عاجلة نفس اليوم.',
-    'فرع مصر الجديدة: عمارات العبور، صلاح سالم، عمارة 31، الدور 14، شقة 3.',
-    'فرع ميدان الجيزة: 1 شارع جامعة القاهرة، ميدان الجيزة، الدور الثامن، مكتب 30.',
+    'فرع مصر الجديدة: عمارات العبور، صلاح سالم، عمارة 31، الدور 14، شقة 163.',
+    'فرع ميدان الجيزة: 1 شارع جامعة القاهرة، ميدان الجيزة، الدور الثامن، شقة 30.',
     'التزام تام بالسرية المطلقة وحماية سرية بيانات ومعلومات عملائنا.'
   ] : [
     'Translators certified by the Egyptian Ministry of Justice with full terminology alignment.',
     'Official certification stamp recognized by all embassies and governmental bodies.',
     'Fast 24-48h delivery with same-day express rush service available.',
     'Heliopolis branch: El-Obour Buildings, Salah Salem, Bldg 31, 14th floor, Apt 163 (Near Fair Zone Metro).',
-    'Giza branch: Omar Effendi Bldg, Giza Square, 8th Floor, Apt 33.',
+    'Giza branch: Omar Effendi Bldg, Giza Square, 8th Floor, Apt 30.',
     'Full and absolute confidentiality of all client data and documents.'
   ];
 
@@ -90,13 +90,13 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
       "address": [
         {
           "@type": "PostalAddress",
-          "streetAddress": isRtl ? 'عمارات العبور، صلاح سالم، عمارة 31، الدور 14، شقة 3' : 'El-Obour Buildings, Salah Salem, Bldg 31, 14th floor, Apt 3',
+          "streetAddress": isRtl ? 'عمارات العبور، صلاح سالم، عمارة 31، الدور 14، شقة 163' : 'El-Obour Buildings, Salah Salem, Bldg 31, 14th floor, Apt 163',
           "addressLocality": isRtl ? 'مصر الجديدة، القاهرة' : 'Heliopolis, Cairo',
           "addressCountry": "EG"
         },
         {
           "@type": "PostalAddress",
-          "streetAddress": isRtl ? '1 شارع جامعة القاهرة، ميدان الجيزة، الدور الثامن، مكتب 30' : '1 Cairo University St., Giza Square, 8th Floor, Office 30',
+          "streetAddress": isRtl ? '1 شارع جامعة القاهرة، ميدان الجيزة، الدور الثامن، شقة 30' : '1 Cairo University St., Giza Square, 8th Floor, Apt 30',
           "addressLocality": isRtl ? 'ميدان الجيزة، الجيزة' : 'Giza Square, Giza',
           "addressCountry": "EG"
         }

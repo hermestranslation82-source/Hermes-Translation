@@ -37,7 +37,7 @@ export function WhyChooseUs({ locale }: { locale: Locale }) {
   return (
     <section className="section-pad bg-[#FAF8F8] overflow-hidden">
       <div className="container-padded">
-        <SectionTitle locale={locale} title={{ ar: '🤔 لماذا تختار هيرميس؟', en: '🤔 Why Choose Hermes?' }} />
+        <SectionTitle locale={locale} title={{ ar: 'ليه تختار هيرميس من بين مكاتب ترجمة معتمدة في مصر؟', en: '🤔 Why Choose Hermes?' }} />
         <motion.div 
           className="grid gap-5 md:grid-cols-2 lg:grid-cols-3"
           variants={containerVariants}

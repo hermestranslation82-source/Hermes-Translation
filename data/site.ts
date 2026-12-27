@@ -72,8 +72,8 @@ export const company = {
   email: 'info@hermes-certified.com',
   whatsapp: '201501591531',
   address: {
-    ar: 'ميدان الجيزة، عمارة عمر أفندي، الدور الثامن، شقة 33',
-    en: 'Omar Effendi Building, Giza Square, 8th Floor, Apt 33'
+    ar: 'ميدان الجيزة، عمارة عمر أفندي، الدور الثامن، شقة 30',
+    en: 'Omar Effendi Building, Giza Square, 8th Floor, Apt 30'
   },
   branches: [
     {
@@ -83,8 +83,8 @@ export const company = {
         en: 'Giza Branch (Main)'
       },
       address: {
-        ar: 'ميدان الجيزة، عمارة عمر أفندي، الدور الثامن، شقة 33',
-        en: 'Omar Effendi Building, Giza Square, 8th Floor, Apt 33'
+        ar: 'ميدان الجيزة، عمارة عمر أفندي، الدور الثامن، شقة 30',
+        en: 'Omar Effendi Building, Giza Square, 8th Floor, Apt 30'
       },
       phone: '+20 150 159 1531',
       whatsapp: '201501591531'

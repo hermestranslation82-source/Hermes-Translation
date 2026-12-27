@@ -10,7 +10,8 @@ export function Logo({ locale, inverted = false, companyName }: { locale: Locale
   return (
     <Link href={`/${locale}`} className="group flex items-center transition-opacity hover:opacity-90" aria-label="Hermes Certified Translation Home">
       <img
-        src={inverted ? "/hermes-logo-white.png" : "/hermes-logo.png"}
+        src={inverted ? "/hermes-logo-white.webp" : "/hermes-logo.webp"}
+        loading={inverted ? "lazy" : "eager"}
         alt="Hermes Certified Translation"
         width={180}
         height={50}
